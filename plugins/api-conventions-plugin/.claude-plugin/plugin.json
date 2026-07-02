@@ -1,0 +1,5 @@
+{
+  "name": "api-conventions-plugin",
+  "description": "Adds an api-conventions skill that dictates best practices for developing RESTful APIs with FastAPI.",
+  "version": "1.0.0"
+}
