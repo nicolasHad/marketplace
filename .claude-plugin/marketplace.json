@@ -5,9 +5,22 @@
   },
   "plugins": [
     {
-      "name": "api-conventions-plugins",
-      "source": "./plugins/api-conventions-plugin/",
+      "name": "api-conventions-plugin",
+      "source": "./plugins/api-conventions-plugin",
       "description": "Adds an api-conventions skill that dictates best practices for developing RESTful APIs with FastAPI."
+    },
+
+    {
+      "name": "algolysis-unit-testing",
+      "source": "./plugins/api-conventions-plugin/skills/algolysis-unit-testing",
+      "description": "This skill provides a set of best practices for unit testing in Algolysis."
+    },
+
+    {
+      "name": "audit-backend",
+      "source": "./plugins/api-conventions-plugin/skills/audit-backend",
+      "description": "Runs a full backend audit by dispatching the six specialist auditor subagents."
     }
+
   ]
 }
