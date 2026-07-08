@@ -1,0 +1,12 @@
+{
+  "name": "api-conventions",
+  "version": "0.1.0",
+  "description": "API design conventions for this codebase: RESTful naming, consistent error formats, request validation, logical nesting, and FastAPI patterns, with worked endpoint examples.",
+  "author": {
+    "name": "Nicholas Hadjisavvas",
+    "email": "nicolashadjisavvas@gmail.com"
+  },
+  "homepage": "https://github.com/nicolasHad/marketplace",
+  "license": "MIT",
+  "keywords": ["api", "rest", "fastapi", "conventions", "backend"]
+}

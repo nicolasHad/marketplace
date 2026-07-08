@@ -1,0 +1,12 @@
+{
+  "name": "backend-audit",
+  "version": "0.1.0",
+  "description": "Multi-agent backend auditor: six read-only specialist subagents (auth, data-layer, API surface, secrets/config, observability, logic) plus an /audit-backend orchestrator skill that runs them in parallel and synthesizes a prioritized report. Tuned for PHP/Laravel and JS/Python/Go/Ruby.",
+  "author": {
+    "name": "Nicholas Hadjisavvas",
+    "email": "nicolashadjisavvas@gmail.com"
+  },
+  "homepage": "https://github.com/nicolasHad/marketplace",
+  "license": "MIT",
+  "keywords": ["audit", "security", "code-review", "laravel", "php", "backend", "subagents"]
+}

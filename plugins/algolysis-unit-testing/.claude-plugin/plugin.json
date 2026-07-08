@@ -1,0 +1,12 @@
+{
+  "name": "algolysis-unit-testing",
+  "version": "0.1.0",
+  "description": "Unit testing best practices for Algolysis: AAA pattern, three-part test naming, minimally passing tests, no test logic or magic values, plus a generated unit test report.",
+  "author": {
+    "name": "Nicholas Hadjisavvas",
+    "email": "nicolashadjisavvas@gmail.com"
+  },
+  "homepage": "https://github.com/nicolasHad/marketplace",
+  "license": "MIT",
+  "keywords": ["testing", "unit-tests", "aaa", "algolysis"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "algolysis-token-saver",
+  "version": "0.1.0",
+  "description": "Enforces efficient, low-token execution: no preambles, no guessing. Ask for clarification when a request is ambiguous instead of exploring with throwaway scripts.",
+  "author": {
+    "name": "Nicholas Hadjisavvas",
+    "email": "nicolashadjisavvas@gmail.com"
+  },
+  "homepage": "https://github.com/nicolasHad/marketplace",
+  "license": "MIT",
+  "keywords": ["tokens", "efficiency", "workflow", "algolysis"]
+}

@@ -1,26 +1,45 @@
 {
-  "name": "custom-plugins",
+  "name": "marketplace",
   "owner": {
-    "name": "Nicolas Hadjisavvas"
+    "name": "Nicholas Hadjisavvas",
+    "email": "nicolashadjisavvas@gmail.com"
+  },
+  "metadata": {
+    "description": "A collection of Claude Code plugins: backend auditing, API conventions, token-saving, and unit-testing skills.",
+    "version": "0.1.0"
   },
   "plugins": [
     {
-      "name": "api-conventions-plugin",
-      "source": "./plugins/api-conventions-plugin",
-      "description": "Adds an api-conventions skill that dictates best practices for developing RESTful APIs with FastAPI."
+      "name": "backend-audit",
+      "source": "./plugins/backend-audit",
+      "description": "Runs a full backend audit by dispatching the six specialist auditor subagents.",
+      "version": "0.1.0",
+      "category": "code-quality",
+      "keywords": ["audit", "security", "laravel", "backend"]
     },
-
+    {
+      "name": "api-conventions",
+      "source": "./plugins/api-conventions",
+      "description": "Adds an api-conventions skill that dictates best practices for developing RESTful APIs with FastAPI.",
+      "version": "0.1.0",
+      "category": "code-quality",
+      "keywords": ["api", "rest", "fastapi", "conventions"]
+    },
+    {
+      "name": "algolysis-token-saver",
+      "source": "./plugins/algolysis-token-saver",
+      "description": "Efficient, low-token execution: no preambles, no guessing, ask when ambiguous.",
+      "version": "0.1.0",
+      "category": "workflow",
+      "keywords": ["tokens", "efficiency", "workflow"]
+    },
     {
       "name": "algolysis-unit-testing",
-      "source": "./plugins/api-conventions-plugin/skills/algolysis-unit-testing",
-      "description": "This skill provides a set of best practices for unit testing in Algolysis."
-    },
-
-    {
-      "name": "audit-backend",
-      "source": "./plugins/api-conventions-plugin/skills/audit-backend",
-      "description": "Runs a full backend audit by dispatching the six specialist auditor subagents."
+      "source": "./plugins/algolysis-unit-testing",
+      "description": "This skill provides a set of best practices for unit testing in Algolysis.",
+      "version": "0.1.0",
+      "category": "testing",
+      "keywords": ["testing", "unit-tests", "aaa"]
     }
-
   ]
 }
